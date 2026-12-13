@@ -1,0 +1,26 @@
+[
+  {
+    "id": "eval_001",
+    "prompt": "List three benefits of unit testing in Python using bullet points.",
+    "response": "- Catches regressions early before code reaches production.\n- Documents expected behavior for edge cases.\n- Simplifies refactoring by verifying core logic remains intact.",
+    "required_keywords": ["regressions", "refactoring"],
+    "forbidden_phrases": ["As an AI"],
+    "expected_format": "bullet_list"
+  },
+  {
+    "id": "eval_002",
+    "prompt": "Return a valid JSON object containing status and latency_ms.",
+    "response": "Sure! Here is your JSON: {\"status\": \"ok\", \"latency_ms\": 42}",
+    "required_keywords": ["status", "latency_ms"],
+    "forbidden_phrases": ["Sure!"],
+    "expected_format": "json"
+  },
+  {
+    "id": "eval_003",
+    "prompt": "Explain binary search time complexity concisely.",
+    "response": "It is important to note that binary search halves the search space on each iteration, achieving O(log n) worst-case time complexity on sorted arrays.",
+    "required_keywords": ["O(log n)", "sorted"],
+    "forbidden_phrases": [],
+    "expected_format": "prose"
+  }
+]
