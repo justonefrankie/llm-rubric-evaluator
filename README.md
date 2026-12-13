@@ -16,5 +16,5 @@ An automated Python evaluation pipeline designed to audit Large Language Model (
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/justonefrankie/llm-rubric-evaluator.git](https://github.com/justonefrankie/llm-rubric-evaluator.git)
+   git clone https://github.com/justonefrankie/llm-rubric-evaluator.git
    cd llm-rubric-evaluator
